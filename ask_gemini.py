@@ -12,7 +12,7 @@ if not key:
     sys.exit("No key found. Add GEMINI_API_KEY to the .env file.")
 
 url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-
+     
 response = requests.post(
     url,
     headers={
