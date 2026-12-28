@@ -2,37 +2,47 @@
 
 ## Problem
 
-Students often visit the college office to ask the same frequently asked questions, such as library timings, fee dates, and office hours. This wastes time for both students and staff.
+Students often visit the college office or ask classmates the same questions about college rules, library timings, office hours, fee payment dates, and other common information. This takes time and may result in inconsistent or incorrect answers.
 
 ## Users
 
 - Students of our college
-- Office staff
+- Office staff (indirectly benefit by answering fewer repetitive questions)
 
-## What we want
+## What We Want
 
-A simple web application where students can type a question and receive a short answer based only on the approved college FAQ.
+A simple web application where students can type a question and receive a short, accurate answer taken only from the approved college FAQ.
 
 ## Success
 
-- Student gets an answer within 10 seconds.
+- A student gets an answer in under 10 seconds.
 - At least 8 out of 10 test questions return the correct FAQ section.
-- The application never invents college rules.
+- The application never invents college rules or information.
+- Answers are based only on the approved college FAQ.
 
-## Not in this version
+## Not in This Version
 
-- Login
+- Login and user accounts
 - Student records
 - Fee payment
 - Voice input
 - Regional languages
+- Chat history
+- Notifications
 
 ## Limits
 
 - Free tools only
-- No personal data
-- Only approved FAQ text
+- No personal data is collected or stored
+- Answers must come only from the approved college FAQ
+- The application is for college-related questions only
 
-Approved by: ____________
+## Assumptions
 
-Date: ____________
+- An approved college FAQ document is available.
+- Students will use the application through a web browser.
+- The FAQ is maintained and approved by the college.
+
+Approved by: ____________________
+
+Date: ____________________
